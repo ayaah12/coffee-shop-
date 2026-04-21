@@ -1,0 +1,753 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alike+Angular&display=swap');/* ده ستايل عملينه لكل صفحة الكافيه */
+   *{margin: 0;
+    padding: 0;
+    box-sizing : border-box;
+    font-family: 'Arial', sans-serif;} 
+
+/* هعمل الالوان اللي هستخدمها داخل الموقع عندي  */
+:root {
+    --primary-color: #6f4c3e; /* لون القهوة */
+    --secondary-color: #f5f5dc; /* لون الكريمة */
+    --accent-color: #d2691e; /* لون الشوكولاتة */
+    --text-color: #333; /* لون النصوص */
+    --background-color: #fff; /* لون الخلفية */
+}
+.body {
+    
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--background-color);
+}
+h1, h2, h3 {
+    font-family: 'Alike Angular', cursive;
+    color: var(--primary-color);
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+/* utility classes*/
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.text-primary {
+    color: var(--primary-color);
+    font-family: 'Alike Angular', cursive; 
+    font-weight: bold;
+    text-align: left;
+    font-size: 1.3em;    
+    line-height: 1.6;
+    margin-bottom: 20px;
+}    
+.about-info {
+    color: #333;
+    font-family: 'Arial', sans-serif; /* أو أي خط آخر */
+    font-weight: normal;
+    text-align: left;
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+
+}
+
+
+
+/* header start  */
+#header {
+     position: fixed; /* علشان يكون ثابت في اعلي الصفحة */
+    background-color: #fff;
+    width: 100%; /* عرض ثابت للوجو */
+    border-bottom: #333 solid 1px;
+      
+}
+#header .navbar {
+    display: flex;
+    /* علشان عايزهم يكونوا جمب بعض */
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    max-width: 1200px; /* عرض ثابت للوجو */
+    margin: auto;
+    height: 90px; /* ارتفاع ثابت للوجو */
+}
+#header .navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--secondary-color);
+    width: 90px; /* عرض ثابت للوجو */
+    border-radius: 20px;
+    
+}
+header .navbar ul {
+    display: flex;
+    
+}
+header .navbar ul li a {
+    padding: 10px 15px;
+    color: var(--primary-color);
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    /* علشان ياخد وقت في تغيير لون الكلام اما اقف عليه  */
+    margin: 0 10px;
+}
+header .navbar ul li a:hover {
+    /* علشان اما اقف علي الكلمة لونها يتغير */
+     color: #b66d55; 
+}
+/* header end */
+/* home stylimg start */
+
+#home {
+    /* background-color: var(--secondary-color); */
+    background-image: url('images/new.jpg');
+    background-position: center center;
+    background-size:cover;
+    /* background-repeat: no-repeat; */
+    padding: 50px 0;
+    text-align: center;
+    
+}
+#home .home-content {
+    display: grid;
+    /* علشان اخلي الكلام والصورة جمب بعض */
+    grid-template-columns:repeat(2,1fr); ;
+  
+    min-height: 100vh;
+    gap: 10rem;
+    align-items: center;
+}
+ #home .home-content video  {
+    width: 90%;
+    max-width: 500px;   /* عدلي الرقم حسب رغبتك */
+    /* height: 250px;      عدلي الرقم حسب رغبتك */
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    display: block;
+    margin: 0 auto;
+    background: #000;
+    /* object-fit: contain; أو cover حسب رغبتك */
+
+  height: auto;
+  max-height: 530px; /* يمكنك تقليلها لو حابة */
+  object-fit: cover;
+  display: block;
+
+}
+ #home .home-content   h1 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: left;
+    font-family: 'Alike Angular', cursive;
+    text-shadow: 1px 1px 2px rgba(126, 107, 107, 0.1);
+    line-height: 1.2;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 50px;
+    color: #ddd;
+
+}
+ #home .home-content  h2 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 24px;
+    text-align: left;
+    color: #ddd;
+}
+ #home .home-content  p {
+    font-size: 1.2em;
+    color: var(--text-color);
+    margin-bottom: 20px;
+    text-align: left;
+    color: #af9c92;
+    margin-top: 20px;
+}
+ #home .home-content  .btn{
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+    border-radius: 30px;
+
+}
+ #home .home-content  .btn:hover {
+    background-color: #b66d55;
+    color: #fff;
+}
+    #home .home-content  .btn:active {
+        background-color: #8b4a3c;
+        transform: scale(0.95);
+    }
+#home .home-content  .btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(182, 109, 85, 0.5);
+}
+/* home styling end */
+
+/* about start */
+#about {
+    background: var(--secondary-color);
+    padding: 50px 0;
+}
+#about , #menu {
+   padding: 6rem;
+   /* margin-bottom: 20px; */
+}
+#about .row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+#about .row img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(199, 196, 196, 0.15);
+    object-fit: cover;
+    max-height: 500px; /* يمكنك تقليلها لو حابة */
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+    /* filter: contrast(1.1) brightness(0.9); */
+}
+#about .item {
+    text-align: left;
+    color: var(--text-color);
+    font-family: 'Arial', sans-serif;
+    font-weight: normal;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    margin-top: 10px;
+
+
+}
+#about .h2 {
+     font-size: 2em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: left;
+    line-height: 1.3;
+    display: block;
+}
+
+
+.about-content {
+     max-width: 1200px; 
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    margin-bottom: 20px;
+
+    }
+/* about end */
+/* menu start */
+
+#discover-btn {
+  background: var(--secondary-color);
+    padding: 50px 0;
+}
+
+#discover-btn .row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+    direction: rtl; /* أضف هذا السطر لعكس الاتجاه */
+
+}
+
+#discover-btn .row img {
+  width: 100%;
+  height: 100%;
+  max-height: 500px ;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+  max-height: 500px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+
+.discover-btn-content{
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.discover-btn-content h2{
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.discover-btn-content p{
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  color: #333;
+  direction: ltr;
+}
+.discover-btn-content .btn{
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.discover-btn-content .btn:hover{
+  background-color: #b66d55;
+}
+
+
+
+/* ===== صفحة المنيو الكاملة ===== */
+/* Main layout */
+.menu-page {
+  padding: 50px 20px;
+  background-color: #fefefe;
+  background-image: url(images/menu3.jpg);
+  background-size: cover;
+  background-repeat: repeat;
+  min-height: 100vh;
+  direction: ltr;
+  text-align: left;
+}
+
+/* Headings */
+.menu-page h1 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-size: 50px;
+  text-decoration: underline;
+}
+
+.menu-category h2 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  font-size: 24px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+/* Menu List */
+.menu-category ul {
+  padding: 0;
+  list-style: none;
+}
+
+.menu-category li {
+  border-bottom: 1px dashed #999;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+/* Menu Item Structure */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: ltr;
+}
+
+.item-name {
+  font-size: 18px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.item-price {
+  font-size: 16px;
+  color: #ccc;
+  white-space: nowrap;
+}
+
+.item-desc {
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 5px;
+  padding-left: 5px;
+}
+
+/* Back Button */
+.back-btn {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.back-btn a {
+  font-size: 18px;
+  color: white;
+  background-color: var(--primary-color);
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.back-btn a:hover {
+  background-color: var(--primary-color);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.3s;
+}
+/* ===== صفحة المنيو الكاملة end ===== */
+/* Testimonials Section */
+/* Testimonials Section - Final Styled */
+#testimonials {
+  background-color: #f9f9f9;
+  padding: 60px 20px;
+  /* margin-top: 20px; */
+  /* margin-bottom: 20px; */
+}
+
+#testimonials h2 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  font-size: 2.5em;
+  font-family: 'Alike Angular', cursive;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.testimonial-item {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-item:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-item p {
+  font-size: 1.1em;
+  color: var(--text-color);
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.testimonial-item h3 {
+  font-size: 1em;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+/* Testimonials Final Touches */
+#testimonials {
+  background-color: #f9f9f9;
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+#testimonials h2 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  font-size: 2.5em;
+  font-family: 'Alike Angular', cursive;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  animation: fadeInUp 1.5s ease-in-out;
+}
+
+.testimonial-item {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.testimonial-item:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.testimonial-item .quote-icon {
+  color: var(--accent-color);
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.testimonial-item p {
+  font-size: 1.1em;
+  color: var(--text-color);
+  margin-bottom: 20px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.testimonial-item h3 {
+  font-size: 1em;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* CONTACT */
+#contact {
+  background-color: var(--secondary-color);
+  padding: 60px 20px;
+  margin-top: 20px;
+  
+}
+
+#contact .row {
+  display: grid;
+    grid-template-columns: repeat(2, 1.4fr);
+    gap: 3rem;
+}
+#contact .row .contact-content {
+width: 100%;
+    margin: 0 auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact h2 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+  font-size: 2.5em;
+  font-family: 'Alike Angular', cursive;
+}
+#contact h3 {
+    font-size: 1.5em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#contact .row .contact-content form input{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+
+}
+#contact .row .contact-content form textarea {
+    display: block;
+    width: 100%;
+    height: 150px;
+    resize: none;
+    padding: 10px;
+    margin: 15px 0;
+}
+#contact .row .contact-content form .btn {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+    border-radius: 30px;
+    margin-top: 20px;
+
+}
+
+#contact .map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+/* footer */
+#footer .footer-top{
+/* background-image: url('images/footer-background.jpg'); */
+    background-color: #af9c92;
+    background-size: cover;
+      padding: 20px 0; 
+    text-align: center;
+    height: 100%;
+    /* margin-bottom: 50px; */
+     
+
+}
+#footer .footer-top .row{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    
+}
+
+#footer .footer-top .copyright {
+    font-size: 14px;
+    color: #fff;
+    margin-top: 40px;
+}
+
+#footer .footer-top h2,h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Alike Angular', cursive;
+    color: #0e0d0d;
+}
+#footer .footer-top p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #0e0d0d;
+}
+#footer .footer-top .social-icons {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 3px;
+    justify-items: center;
+    color: #000;
+}
+#footer .footer-top .social-icons a {
+    color: #fff;
+    font-size: 1.5em;
+    transition: color 0.3s ease;
+}
+#footer .footer-top .social-icons a:hover {
+    color: white;
+}
+#footer .footer-bottom {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+#footer .footer-bottom p {
+    font-size: 1em;
+    margin: 0;
+}
+#footer .footer-bottom a {
+    color: #b66d55;
+    text-decoration: none;
+}
+#footer .footer-bottom a:hover {
+    text-decoration: underline;
+}
+/* Responsive Styles */
+@media (max-width: 768px) {
+    #home .home-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    #home .home-content video {
+        width: 100%;
+        max-width: 100%;
+    }
+    #about .row {
+        grid-template-columns: 1fr;
+    }
+    #contact .row {
+        grid-template-columns: 1fr;
+    }
+    #menu .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* fade-in animation */
+
+
+/* Fade-in فقط للعناصر اللي معاها الكلاس ده */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease forwards;
+  animation-delay: 0.4s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

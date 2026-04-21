@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="coffe.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+  <link rel="icon" href="images/about.jpg" type="image/x-icon"/>
+</head>
+<body>
+
+  <!-- ✅ Navbar (بدون fade-in) -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="#home"><img src="images/logo2.jpg" alt="Logo" class="logo"></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#discover-btn">Menu</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ✅ باقي الصفحة داخل div بfade-in -->
+  <main class="fade-in">
+    <!-- home -->
+    <section id="home">
+      <div class="container">
+        <div class="home-content">
+          <div class="content-text">
+            <h2>Freshly Brewed Coffee</h2>
+            <h1>Welcome to Our Coffee Shop</h1>
+            <p>Experience the best coffee in town, crafted with passion and served with love.</p>
+            <a href="#" class="btn">Explore More<i class="fa-solid fa-cart-shopping"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section id="about">
+      <div class="container">
+        <div class="row">
+          <img src="images/menu.jpg" alt="">
+          <div class="about-content">
+            <h2><span class="text-primary">Coffee Shop</span> <span class="about-info"> About Info</span></h2>
+            <p>We are a local coffee shop dedicated to providing the best coffee experience. Our beans are sourced from the finest farms, and our baristas are trained to perfection.</p>
+            <div class="item">
+              <h3>Quality Coffee</h3>
+              <p>We serve only the highest quality coffee, brewed to perfection.</p>
+            </div>
+            <div class="item">
+              <h3>Friendly Staff</h3>
+              <p>Our staff is friendly and knowledgeable, ready to help you find your perfect cup.</p>
+            </div>
+            <div class="item">
+              <h3>Cozy Atmosphere</h3>
+              <p>Enjoy your coffee in a cozy and welcoming environment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- menu preview -->
+    <section id="discover-btn" class="menu">
+      <div class="container">
+        <div class="row">
+          <img src="images/944823c8da20710db5806ca6ba297a0f.jpg" alt="Menu Image">
+          <div class="discover-btn-content">
+            <h2><span class="text-primary">Discover Our Menu</span></h2>
+            <p>Whether it’s your favorite go-to cup of coffee to get your day started or a quick pick-me-up treat, we’ve got something for everyone.</p>
+            <p>Here are some sips and bites to help you celebrate the little joys of everyday.</p>
+            <a href="menu.html" class="btn">Explore more about our Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonials -->
+    <section id="testimonials">
+      <div class="container">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-grid">
+          <div class="testimonial-item">
+            <img src="https://i.pravatar.cc/100?img=1" alt="Sarah" />
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"Best coffee in town! The atmosphere is perfect for relaxing or working."</p>
+            <h3>- Sarah J.</h3>
+          </div>
+          <div class="testimonial-item">
+            <img src="https://i.pravatar.cc/100?img=2" alt="Mike" />
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"I love the variety of drinks and the friendly staff. Highly recommend!"</p>
+            <h3>- Mike T.</h3>
+          </div>
+          <div class="testimonial-item">
+            <img src="https://i.pravatar.cc/100?img=3" alt="Emily" />
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"A cozy place with amazing coffee. My favorite spot to unwind."</p>
+            <h3>- Emily R.</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact">
+      <div class="container">
+        <h2>Reservation Area</h2>
+        <div class="row">
+          <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=..." width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <div class="contact-content">
+            <h3>Book A Table</h3>
+            <form action="#" method="post">
+              <input type="text" name="name" placeholder="Your Name" required>
+              <input type="email" name="email" placeholder="Your Email" required>
+              <input type="number" name="persons" placeholder="Persons" required>
+              <input type="date" name="date" required>
+              <input type="time" name="time" required>
+              <textarea name="message" placeholder="Your Message" rows="6"></textarea>
+              <button type="submit" class="btn">Book A Table</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div class="col">
+              <h3>About Us</h3>
+              <p>We are a local coffee shop dedicated to providing the best coffee experience.</p>
+              <ul>
+                <li><i class="fas fa-map-marker-alt"></i> 123 Coffee St, City, Country</li>
+                <li><i class="fas fa-phone"></i> +123 456 7890</li>
+              </ul>
+            </div>
+            <div class="col">
+              <h3>Quick Links</h3>
+              <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#discover-btn">Menu</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="col">
+              <h3>Follow Us</h3>
+              <ul class="social-links">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2025 Coffee Shop. All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+</body>
+</html>
